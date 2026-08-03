@@ -49,7 +49,7 @@
 <tr>
 <td width="50%">
 
-**💰 Digital Wallet API** *(push to GitHub)*
+**💰 Digital Wallet API** 
 
 Secure wallet management REST API with JWT auth, RBAC, and ACID-compliant P2P transfers.
 
@@ -62,7 +62,7 @@ Secure wallet management REST API with JWT auth, RBAC, and ACID-compliant P2P tr
 </td>
 <td width="50%">
 
-**🔗 URL Shortener Microservice** *(push to GitHub)*
+**🔗 URL Shortener Microservice** 
 
 High-throughput URL shortener with Base62 encoding and a Redis caching layer.
 
